@@ -59,6 +59,7 @@ For the best experience images try to add following labels;
 | Label                             | Description                                                                                                     |
 | --------------------------------- | --------------------------------------------------------------------------------------------------------------- |
 | org.opencontainers.image.created  | If missing it will attempt to list the last 6 months of releases found based on type                            |
+|                                   | Anything after an underscore is ignored when parsing the date                                                  |
 |                                   | otherwise falls back to all found releases                                                                      |
 |                                   |                                                                                                                 |
 | org.opencontainers.image.source   | Attempts to use this as the source                                                                              |

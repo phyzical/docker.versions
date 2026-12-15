@@ -62,7 +62,11 @@ class Container
         $this->repositorySecondarySource = $labels[self::$LABELS["secondarySource"]] ?? "";
         $this->imageVersion = $labels[self::$LABELS["version"]] ?? "";
         $this->tagIgnorePrefixes = array_filter(explode(",", $labels[self::$LABELS["tagIgnorePrefixes"]])) ?? [];
-        $this->imageCreatedAt = Generic::convertToDateString($labels[self::$LABELS["created"]]) ?? "";
+        $imageCreatedAt = $labels[self::$LABELS["created"]] ?? null;
+        if (is_string($imageCreatedAt)) {
+            $imageCreatedAt = explode('_', $imageCreatedAt, 2)[0];
+        }
+        $this->imageCreatedAt = Generic::convertToDateString($imageCreatedAt);
         $this->sourceType = $labels[self::$LABELS["sourceType"]] ?? "";
         $this->imageSourceType = $labels[self::$LABELS["imageSourceType"]] ?? "";
     }
