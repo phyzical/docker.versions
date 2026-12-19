@@ -139,3 +139,7 @@ below are a few examples of what can happen
 
 * when duplicated changelogs are detected
 ![Duplicated releases](images/duplicated.png)
+
+---
+
+[Buy me a beer](https://buymeacoffee.com/phyzical)
